@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT XA1 - Cool Home Menu Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+
+    <nav>
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#discord-server">Discord Server</a></li>
+            <li><a href="#social">Social</a></li>
+        </ul>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="close-menu" id="close-menu">&times;</button>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#discord-server">Discord Server</a></li>
+            <li><a href="#social">Social</a></li>
+        </ul>
+    </div>
+
+    <header id="home">
+        <h1>XA1</h1>
+        <p>Welcome to my digital lair – where creativity meets code!</p>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hey! I'm XA1, a creative coder, gamer, and social media enthusiast. I love building cool stuff, connecting with people, and exploring the digital world.</p>
+            <button onclick="toggleBio()">Reveal More</button>
+            <p id="extra-bio" style="display: none;">I'm passionate about web dev, memes, and late-night gaming sessions. Let's connect!</p>
+        </section>
+
+        <section id="services">
+            <h2>My Services</h2>
+            <div class="services">
+                <div class="service">
+                    <h3>Web Development</h3>
+                    <p>I create sleek, responsive websites like this one. From simple pages to full apps – let's build something awesome!</p>
+                </div>
+                <div class="service">
+                    <h3>Social Media Management</h3>
+                    <p>Helping grow your online presence on platforms like Instagram and Discord.</p>
+                </div>
+                <div class="service">
+                    <h3>Community Building</h3>
+                    <p>Running Discord servers, fostering communities, and organizing events. Let's make connections that matter!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="discord-server">
+            <h2>My Discord Server</h2>
+            <p class="discord-server-explanation">marhba bikom kamlin adrari o driat ntmna i 3jbkom ❤꧁𓊈𒆜𝓧𝓐𝟣 𝓣𝓔𝓐𝓜𒆜𓊉꧂🤝 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 𝐁𝐑𝐎𝐒 🤝  🇲🇦 🇺🇸 🇪🇺</p>
+            <p>Join our awesome community for fun, games, and coding vibes!</p>
+        </section>
+
+        <section id="social">
+            <h2>Connect With Me</h2>
+            <div class="social-links">
+                <a href="https://www.instagram.com/abdo_kassi99/?__pwa=1" target="_blank">Instagram</a>
+                <a href="https://discord.gg/CpMWKp4T" target="_blank">Discord Server</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        Built with ❤️ by K. ABDO | Powered by HTML, CSS, and JS
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
